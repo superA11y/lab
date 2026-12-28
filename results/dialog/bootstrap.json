@@ -1,0 +1,21 @@
+{
+  "library": "bootstrap 5.3.9",
+  "browser": "Chromium 161.0.8219.4",
+  "system": "macOS",
+  "recorded": "2026-12-28",
+  "repeatedByHand": null,
+  "seen": {
+    "Enter opens it": "yes",
+    "Focus starts on": "the dialog itself",
+    "Tab reaches the page behind": "no",
+    "The page behind, for screen readers": "not hidden; `aria-modal` asks screen readers to skip it",
+    "Escape closes it": "yes",
+    "Focus after Escape": "the button that opened it",
+    "The page behind, the second time it opens": "not hidden; `aria-modal` asks screen readers to skip it",
+    "Its own button closes it": "yes",
+    "Focus after its own button": "the button that opened it",
+    "“Blocked aria-hidden” in Chrome's console": "no",
+    "Scrolls sideways at 320px": "no",
+    "axe-core on the open dialog": "no issues found by its rules"
+  }
+}
