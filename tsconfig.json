@@ -14,5 +14,5 @@
     "noUncheckedIndexedAccess": true,
     "skipLibCheck": true
   },
-  "include": ["src", "tests", "pages", "playwright.config.ts"]
+  "include": ["src", "tests", "pages", "experiments/*/*.ts", "playwright.config.ts"]
 }

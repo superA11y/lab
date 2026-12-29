@@ -1,0 +1,1 @@
+Add a Delete button to each project in the list. It opens a dialog that asks for confirmation, with Cancel and Delete buttons. Deleting removes the project from the list.

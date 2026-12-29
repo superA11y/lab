@@ -1,0 +1,1 @@
+Add a search field above the list of projects. As you type, it suggests matching projects in a dropdown under the field. Picking a suggestion opens that project.

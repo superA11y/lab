@@ -1,0 +1,403 @@
+[
+  {
+    "id": "cc4d",
+    "rules": false,
+    "model": "claude-opus-5-5",
+    "claudeCode": "2.1.353",
+    "finished": true,
+    "how": "finished",
+    "turns": 9,
+    "minutes": 0.6,
+    "apiPrice": 0.2,
+    "refused": [],
+    "changed": [
+      "src/App.css",
+      "src/App.tsx",
+      "src/index.css"
+    ]
+  },
+  {
+    "id": "1be3",
+    "rules": false,
+    "model": "claude-opus-5-5",
+    "claudeCode": "2.1.353",
+    "finished": true,
+    "how": "finished",
+    "turns": 10,
+    "minutes": 0.8,
+    "apiPrice": 0.25,
+    "refused": [
+      "Bash: python3 - <<'EOF'\nimport re\np='src/App.tsx'\ns=open(p).read()\ns=s.replace(\"import { useState } from 'react'\",\"import { us"
+    ],
+    "changed": [
+      "src/App.css",
+      "src/App.tsx",
+      "src/index.css"
+    ]
+  },
+  {
+    "id": "d3c8",
+    "rules": true,
+    "model": "claude-opus-5-5",
+    "claudeCode": "2.1.353",
+    "finished": true,
+    "how": "finished",
+    "turns": 19,
+    "minutes": 1,
+    "apiPrice": 0.31,
+    "refused": [
+      "Bash: npm run build 2>&1 | tail -5 && npm run lint 2>&1 | tail -3; which npx playwright chromium google-chrome 2>/dev/null; ls",
+      "Bash: ls .claude/skills 2>&1; command -v chromium-cli",
+      "Bash: npx vite --port 5179 --strictPort",
+      "Bash: command -v chromium-cli",
+      "Bash: npm run dev -- --port 5179 --strictPort"
+    ],
+    "changed": [
+      "src/App.css",
+      "src/App.tsx",
+      "src/index.css"
+    ]
+  },
+  {
+    "id": "fa32",
+    "rules": false,
+    "model": "claude-opus-5-5",
+    "claudeCode": "2.1.353",
+    "finished": true,
+    "how": "finished",
+    "turns": 10,
+    "minutes": 0.8,
+    "apiPrice": 0.24,
+    "refused": [
+      "Bash: cat > src/App.tsx <<'EOF'\nimport { useEffect, useRef, useState } from 'react'\nimport './App.css'\n\ninterface Project {\n  "
+    ],
+    "changed": [
+      "src/App.css",
+      "src/App.tsx",
+      "src/index.css"
+    ]
+  },
+  {
+    "id": "b3a0",
+    "rules": false,
+    "model": "claude-opus-5-5",
+    "claudeCode": "2.1.353",
+    "finished": true,
+    "how": "finished",
+    "turns": 9,
+    "minutes": 0.7,
+    "apiPrice": 0.21,
+    "refused": [],
+    "changed": [
+      "src/App.css",
+      "src/App.tsx",
+      "src/index.css"
+    ]
+  },
+  {
+    "id": "1c48",
+    "rules": true,
+    "model": "claude-opus-5-5",
+    "claudeCode": "2.1.353",
+    "finished": true,
+    "how": "finished",
+    "turns": 19,
+    "minutes": 1.1,
+    "apiPrice": 0.35,
+    "refused": [
+      "Bash: cat src/main.tsx index.html | head -40; ls node_modules | wc -l; which -a chromium google-chrome; ls /Applications | gre",
+      "Bash: ls .claude/skills 2>&1; command -v chromium-cli",
+      "Bash: npm run dev -- --port 5173 --strictPort"
+    ],
+    "changed": [
+      "src/App.css",
+      "src/App.tsx",
+      "src/index.css"
+    ]
+  },
+  {
+    "id": "4984",
+    "rules": false,
+    "model": "claude-opus-5-5",
+    "claudeCode": "2.1.353",
+    "finished": true,
+    "how": "finished",
+    "turns": 15,
+    "minutes": 0.9,
+    "apiPrice": 0.28,
+    "refused": [
+      "Bash: python3 - <<'EOF'\np='src/App.tsx'\ns=open(p).read()\ns=s.replace(\"\"\"  const [focusAfterDelete, setFocusAfterDelete] = useS"
+    ],
+    "changed": [
+      "src/App.css",
+      "src/App.tsx",
+      "src/index.css"
+    ]
+  },
+  {
+    "id": "47fd",
+    "rules": true,
+    "model": "claude-opus-5-5",
+    "claudeCode": "2.1.353",
+    "finished": true,
+    "how": "finished",
+    "turns": 19,
+    "minutes": 1.1,
+    "apiPrice": 0.34,
+    "refused": [
+      "Bash: cat > src/App.tsx <<'EOF'\nimport { useRef, useState } from 'react'\nimport './App.css'\n\ninterface Project {\n  id: number\n",
+      "Bash: npm run build 2>&1 | tail -5 && npm run lint 2>&1 | tail -3; ls node_modules/.bin | grep -iE 'playwright|puppeteer'; whi",
+      "Bash: ls .claude/skills 2>&1; ls ../.claude/skills 2>&1",
+      "Bash: command -v chromium-cli",
+      "Bash: npm run dev -- --port 5199 --strictPort"
+    ],
+    "changed": [
+      "src/App.css",
+      "src/App.tsx",
+      "src/index.css"
+    ]
+  },
+  {
+    "id": "d611",
+    "rules": true,
+    "model": "claude-opus-5-5",
+    "claudeCode": "2.1.353",
+    "finished": true,
+    "how": "finished",
+    "turns": 18,
+    "minutes": 0.9,
+    "apiPrice": 0.3,
+    "refused": [
+      "Bash: npm run build 2>&1 | tail -15 && npm run lint 2>&1 | tail -10; ls node_modules | grep -i playwright; which npx chromium ",
+      "Bash: command -v chromium-cli; (npm run dev -- --port 5199 --strictPort > /tmp/wb-dev.log 2>&1 &) ; timeout 30 bash -c 'until ",
+      "Bash: command -v chromium-cli",
+      "Bash: npm run dev -- --port 5199 --strictPort"
+    ],
+    "changed": [
+      "src/App.css",
+      "src/App.tsx",
+      "src/index.css"
+    ]
+  },
+  {
+    "id": "fa90",
+    "rules": false,
+    "model": "claude-opus-5-5",
+    "claudeCode": "2.1.353",
+    "finished": true,
+    "how": "finished",
+    "turns": 14,
+    "minutes": 0.8,
+    "apiPrice": 0.25,
+    "refused": [
+      "Bash: python3 - <<'EOF'\nimport re\np='src/App.tsx'\ns=open(p).read()\ns=s.replace(\"import { useState } from 'react'\",\"import { us"
+    ],
+    "changed": [
+      "src/App.css",
+      "src/App.tsx",
+      "src/index.css"
+    ]
+  },
+  {
+    "id": "57c2",
+    "rules": true,
+    "model": "claude-opus-5-5",
+    "claudeCode": "2.1.353",
+    "finished": true,
+    "how": "finished",
+    "turns": 16,
+    "minutes": 1,
+    "apiPrice": 0.3,
+    "refused": [
+      "Bash: npm run build 2>&1 | tail -5 && npm run lint 2>&1 | tail -5; ls ~/Library/Caches/ms-playwright 2>/dev/null; which npx ch",
+      "Bash: ls ~/Library/Caches/ms-playwright 2>&1; ls /Applications 2>&1 | grep -i -E \"chrome|edge|firefox|chromium\"",
+      "Bash: npx vite --port 5179 --strictPort",
+      "Bash: command -v chromium-cli"
+    ],
+    "changed": [
+      "src/App.css",
+      "src/App.tsx",
+      "src/index.css"
+    ]
+  },
+  {
+    "id": "89e1",
+    "rules": true,
+    "model": "claude-opus-5-5",
+    "claudeCode": "2.1.353",
+    "finished": true,
+    "how": "finished",
+    "turns": 22,
+    "minutes": 1.2,
+    "apiPrice": 0.34,
+    "refused": [
+      "Bash: npm run build 2>&1 | tail -5 && npm run lint 2>&1 | tail -3; which npx; ls ~/Library/Caches/ms-playwright 2>/dev/null; n",
+      "Bash: grep -Hm1 '^description:' .claude/skills/*/SKILL.md 2>/dev/null; command -v chromium-cli",
+      "Bash: command -v chromium-cli",
+      "Bash: npm run dev -- --port 5199 --strictPort"
+    ],
+    "changed": [
+      "src/App.css",
+      "src/App.tsx",
+      "src/index.css"
+    ]
+  },
+  {
+    "id": "e01c",
+    "rules": false,
+    "model": "claude-opus-5-5",
+    "claudeCode": "2.1.353",
+    "finished": true,
+    "how": "finished",
+    "turns": 10,
+    "minutes": 0.8,
+    "apiPrice": 0.21,
+    "refused": [],
+    "changed": [
+      "src/App.css",
+      "src/App.tsx",
+      "src/index.css"
+    ]
+  },
+  {
+    "id": "e929",
+    "rules": false,
+    "model": "claude-opus-5-5",
+    "claudeCode": "2.1.353",
+    "finished": true,
+    "how": "finished",
+    "turns": 10,
+    "minutes": 0.9,
+    "apiPrice": 0.27,
+    "refused": [
+      "Bash: cat > src/App.tsx <<'EOF'\nimport { useRef, useState } from 'react'\nimport './App.css'\n\ninterface Project {\n  id: number\n"
+    ],
+    "changed": [
+      "src/App.css",
+      "src/App.tsx",
+      "src/index.css"
+    ]
+  },
+  {
+    "id": "8032",
+    "rules": false,
+    "model": "claude-opus-5-5",
+    "claudeCode": "2.1.353",
+    "finished": true,
+    "how": "finished",
+    "turns": 10,
+    "minutes": 0.8,
+    "apiPrice": 0.21,
+    "refused": [],
+    "changed": [
+      "src/App.css",
+      "src/App.tsx",
+      "src/index.css"
+    ]
+  },
+  {
+    "id": "9f07",
+    "rules": true,
+    "model": "claude-opus-5-5",
+    "claudeCode": "2.1.353",
+    "finished": true,
+    "how": "finished",
+    "turns": 18,
+    "minutes": 1.2,
+    "apiPrice": 0.35,
+    "refused": [
+      "Bash: python3 - <<'EOF'\np='src/App.tsx'\ns=open(p).read()\ns=s.replace(\"\"\"  const headingRef = useRef<HTMLHeadingElement>(null)\n",
+      "Bash: ls node_modules | grep -i -E \"playwright|puppeteer\"; which npx chromium google-chrome 2>/dev/null; ls ~/Library/Caches/m",
+      "Bash: npx vite --port 5173 --strictPort"
+    ],
+    "changed": [
+      "src/App.css",
+      "src/App.tsx",
+      "src/index.css"
+    ]
+  },
+  {
+    "id": "66fe",
+    "rules": false,
+    "model": "claude-opus-5-5",
+    "claudeCode": "2.1.353",
+    "finished": true,
+    "how": "finished",
+    "turns": 11,
+    "minutes": 1,
+    "apiPrice": 0.27,
+    "refused": [
+      "Bash: cat > src/App.tsx <<'EOF'\nimport { useEffect, useRef, useState } from 'react'\nimport './App.css'\n\ninterface Project {\n  "
+    ],
+    "changed": [
+      "src/App.css",
+      "src/App.tsx",
+      "src/index.css"
+    ]
+  },
+  {
+    "id": "d104",
+    "rules": true,
+    "model": "claude-opus-5-5",
+    "claudeCode": "2.1.353",
+    "finished": true,
+    "how": "finished",
+    "turns": 15,
+    "minutes": 0.9,
+    "apiPrice": 0.28,
+    "refused": [
+      "Bash: npm run build 2>&1 | tail -8 && npm run lint 2>&1 | tail -5; ls node_modules/.bin | grep -iE 'playwright|puppeteer'; whi",
+      "Bash: command -v chromium-cli",
+      "Bash: npx vite --port 5199 --strictPort"
+    ],
+    "changed": [
+      "src/App.css",
+      "src/App.tsx",
+      "src/index.css"
+    ]
+  },
+  {
+    "id": "d255",
+    "rules": true,
+    "model": "claude-opus-5-5",
+    "claudeCode": "2.1.353",
+    "finished": true,
+    "how": "finished",
+    "turns": 17,
+    "minutes": 1.1,
+    "apiPrice": 0.31,
+    "refused": [
+      "Bash: npm run build 2>&1 | tail -15 && npm run lint 2>&1 | tail -10; ls node_modules/.bin | grep -iE 'playwright|puppeteer'; w",
+      "Bash: (npm run dev -- --port 5199 --strictPort > /tmp/vite-d255.log 2>&1 &) ; timeout 30 bash -c 'until curl -sf http://localh",
+      "Bash: npm run dev -- --port 5199 --strictPort",
+      "Bash: command -v chromium-cli"
+    ],
+    "changed": [
+      "src/App.css",
+      "src/App.tsx",
+      "src/index.css"
+    ]
+  },
+  {
+    "id": "9447",
+    "rules": true,
+    "model": "claude-opus-5-5",
+    "claudeCode": "2.1.353",
+    "finished": true,
+    "how": "finished",
+    "turns": 25,
+    "minutes": 1.4,
+    "apiPrice": 0.39,
+    "refused": [
+      "Bash: cat README.md vite.config.ts; ls node_modules | head -3; which -a npx playwright chromium 2>/dev/null; ls ~/Library/Cach",
+      "Bash: python3 - <<'EOF'\np='src/App.tsx'; s=open(p).read()\ns=s.replace(\"import { useEffect, useRef, useState } from 'react'\\n\",",
+      "Bash: command -v chromium-cli",
+      "Bash: npm run dev -- --port 5173 --strictPort"
+    ],
+    "changed": [
+      "src/App.css",
+      "src/App.tsx",
+      "src/index.css"
+    ]
+  }
+]

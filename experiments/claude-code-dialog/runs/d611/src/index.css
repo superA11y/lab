@@ -1,0 +1,38 @@
+:root {
+  --text: #1f2430;
+  --muted: #5a6172;
+  --background: #ffffff;
+  --border: #dfe2e8;
+  --border-strong: #767d8d;
+  --danger: #b42318;
+  --focus: #1d4ed8;
+
+  font: 16px/1.5 system-ui, 'Segoe UI', Roboto, sans-serif;
+  color: var(--text);
+  background: var(--background);
+}
+
+body {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+}
+
+a:focus-visible,
+button:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+h1 {
+  margin: 0 0 16px;
+  font-size: 28px;
+}
+
+h2 {
+  margin: 0;
+  font-size: 18px;
+}
